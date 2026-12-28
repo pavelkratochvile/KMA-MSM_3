@@ -320,7 +320,7 @@ if __name__ == "__main__":
     axes[0, 0].set_ylabel("Rezidua")
 
     # Q-Q graf reziduí (normalita)
-    sm.qqplot(resid, line="45", ax=axes[0, 1], marker="o", markersize=2.5, alpha=0.4)
+    sm.qqplot(resid, line="45", fit=True ,ax=axes[0, 1], marker="o", markersize=2.5, alpha=0.4)
     axes[0, 1].set_title("Q-Q graf reziduí")
 
     # Cookova vzdálenost
